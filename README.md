@@ -1,0 +1,2 @@
+# KiawiTechDBA
+DBA Training scripts
